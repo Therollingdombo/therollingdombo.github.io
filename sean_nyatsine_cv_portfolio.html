@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sean Nyatsine | Nanoscale Science &amp; Biomanufacturing CV</title>
+    <meta name="description" content="CV and research portfolio of Sean Nyatsine, M.S. candidate in Nanoscale Science and Engineering at the University at Albany (CNSE), specializing in nanoparticle oxygen sensing, mammalian cell culture, and biomanufacturing.">
+    <meta name="author" content="Sean Nyatsine">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / LinkedIn Metadata -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sean Nyatsine | Nanoscale Science &amp; Biomanufacturing CV">
+    <meta property="og:description" content="M.S. in Nanoscale Science &amp; Engineering at UAlbany (CNSE). Research in PtTFP nanoparticle oxygen sensing, CHO-GS biomanufacturing, and imaging flow cytometry.">
+    <meta property="og:site_name" content="Sean Nyatsine CV">
+
+    <!-- Twitter Card Metadata -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Sean Nyatsine | Nanoscale Science &amp; Biomanufacturing CV">
+    <meta name="twitter:description" content="M.S. in Nanoscale Science &amp; Engineering at UAlbany (CNSE). Research in PtTFP nanoparticle oxygen sensing, CHO-GS biomanufacturing, and imaging flow cytometry.">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Sean Nyatsine",
+      "jobTitle": "M.S. Candidate in Nanoscale Science and Engineering",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "University at Albany (CNSE)"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/sean-nyatsine/"
+      ]
+    }
+    </script>
+
+    <!-- Load Google Font: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            50: '#f0f4f8',
+                            100: '#d9e2ec',
+                            200: '#bcccdc',
+                            300: '#9fb3c8',
+                            400: '#829ab1',
+                            500: '#627d98',
+                            600: '#486581',
+                            700: '#334e68',
+                            800: '#1e293b',
+                            900: '#0f172a',
+                            950: '#090d16',
+                        },
+                        biotech: {
+                            400: '#2dd4bf',
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                            700: '#0f766e',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Subtle fade-in animation for scroll reveals */
+        .reveal {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Print / Save PDF Styling */
+        @media print {
+            body {
+                background-color: #ffffff !important;
+                color: #0f172a !important;
+                font-size: 11pt;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .reveal {
+                opacity: 1 !important;
+                transform: none !important;
+            }
+            section {
+                break-inside: avoid;
+                page-break-inside: avoid;
+                margin-bottom: 1.5rem !important;
+                padding-top: 0.5rem !important;
+                padding-bottom: 0.5rem !important;
+            }
+            .shadow-sm, .shadow-md, .shadow-lg, .border {
+                box-shadow: none !important;
+            }
+            a {
+                text-decoration: none !important;
+                color: #0f172a !important;
+            }
+            .print-full-width {
+                max-width: 100% !important;
+                padding: 0 !important;
+                margin: 0 !important;
+            }
+        }
+
+        /* Custom subtle grid background for hero */
+        .bg-grid-pattern {
+            background-image: radial-gradient(rgba(20, 184, 166, 0.12) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .dark .bg-grid-pattern {
+            background-image: radial-gradient(rgba(45, 212, 191, 0.08) 1px, transparent 1px);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-navy-950 dark:text-slate-100 transition-colors duration-300 antialiased selection:bg-biotech-500/20 selection:text-biotech-700 dark:selection:text-biotech-400">
+
+    <!-- Sticky Navigation Bar -->
+    <header class="no-print sticky top-0 z-50 backdrop-blur-md bg-white/85 dark:bg-navy-900/85 border-b border-slate-200/80 dark:border-navy-800 transition-colors duration-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <!-- Brand / Name -->
+            <a href="#top" class="flex items-center gap-2.5 group">
+                <div class="w-9 h-9 rounded-lg bg-navy-900 dark:bg-biotech-600 text-white flex items-center justify-center font-bold text-sm tracking-wider shadow-sm group-hover:bg-biotech-600 dark:group-hover:bg-biotech-500 transition-colors">
+                    SN
+                </div>
+                <span class="font-semibold text-navy-900 dark:text-white tracking-tight hidden sm:inline">Sean Nyatsine</span>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300">
+                <a href="#about" class="hover:text-biotech-600 dark:hover:text-biotech-400 transition-colors">About</a>
+                <a href="#education" class="hover:text-biotech-600 dark:hover:text-biotech-400 transition-colors">Education</a>
+                <a href="#research" class="hover:text-biotech-600 dark:hover:text-biotech-400 transition-colors">Research</a>
+                <a href="#presentations" class="hover:text-biotech-600 dark:hover:text-biotech-400 transition-colors">Seminars</a>
+                <a href="#projects" class="hover:text-biotech-600 dark:hover:text-biotech-400 transition-colors">Initiatives</a>
+                <a href="#skills" class="hover:text-biotech-600 dark:hover:text-biotech-400 transition-colors">Skills</a>
+            </nav>
+
+            <!-- Action Controls -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <!-- Print / Save PDF Button -->
+                <button onclick="window.print()" title="Print or Save as PDF" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-navy-900 hover:bg-navy-800 dark:bg-biotech-600 dark:hover:bg-biotech-500 text-white transition-all shadow-sm active:scale-95">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path>
+                    </svg>
+                    <span class="hidden sm:inline">Print / Save PDF</span>
+                    <span class="sm:hidden">PDF</span>
+                </button>
+
+                <!-- Dark Mode Toggle -->
+                <button id="theme-toggle" aria-label="Toggle Dark Mode" class="p-2 rounded-lg border border-slate-200 dark:border-navy-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-navy-800 transition-colors">
+                    <!-- Sun Icon (shown in dark mode) -->
+                    <svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-biotech-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                    </svg>
+                    <!-- Moon Icon (shown in light mode) -->
+                    <svg id="theme-toggle-dark-icon" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="top" class="print-full-width">
+        <!-- Hero Section -->
+        <section class="relative overflow-hidden bg-white dark:bg-navy-900 border-b border-slate-200 dark:border-navy-800 bg-grid-pattern">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+                <div class="flex flex-col gap-6">
+                    <!-- Location & Status Badge -->
+                    <div class="flex flex-wrap items-center gap-3 text-xs sm:text-sm font-medium">
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-biotech-500/10 text-biotech-700 dark:text-biotech-400 border border-biotech-500/20">
+                            <span class="w-2 h-2 rounded-full bg-biotech-500 animate-pulse"></span>
+                            Open to Research & Biomanufacturing Collaborations
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 text-slate-600 dark:text-slate-400">
+                            <svg class="w-4 h-4 text-biotech-600 dark:text-biotech-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                            Albany, NY
+                        </span>
+                    </div>
+
+                    <!-- Name & Headline -->
+                    <div>
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-navy-900 dark:text-white">
+                            Sean Nyatsine
+                        </h1>
+                        <p class="mt-3 text-lg sm:text-xl font-medium text-biotech-700 dark:text-biotech-400 max-w-3xl leading-relaxed">
+                            M.S. Candidate in Nanoscale Science &amp; Engineering | University at Albany (CNSE)
+                        </p>
+                    </div>
+
+                    <!-- Contact Links -->
+                    <div class="no-print flex flex-wrap items-center gap-3 pt-2">
+                        <a href="mailto:snyatsine@albany.edu" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 dark:bg-white dark:hover:bg-slate-200 text-white dark:text-navy-900 text-sm font-medium shadow-sm transition-all active:scale-95">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                            Email / Outlook
+                        </a>
+                        <a href="https://www.linkedin.com/in/sean-nyatsine/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white dark:bg-navy-800 hover:bg-slate-50 dark:hover:bg-navy-700 text-navy-900 dark:text-white border border-slate-200 dark:border-navy-700 text-sm font-medium shadow-sm transition-all active:scale-95">
+                            <svg class="w-4 h-4 text-[#0A66C2] dark:text-biotech-400" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                            LinkedIn
+                        </a>
+                        <a href="https://scholar.google.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white dark:bg-navy-800 hover:bg-slate-50 dark:hover:bg-navy-700 text-navy-900 dark:text-white border border-slate-200 dark:border-navy-700 text-sm font-medium shadow-sm transition-all active:scale-95">
+                            <svg class="w-4 h-4 text-biotech-600 dark:text-biotech-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"></path>
+                            </svg>
+                            Google Scholar
+                        </a>
+                        <button onclick="window.print()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-biotech-50 dark:bg-biotech-500/10 hover:bg-biotech-100 dark:hover:bg-biotech-500/20 text-biotech-700 dark:text-biotech-300 border border-biotech-200 dark:border-biotech-500/30 text-sm font-medium transition-all active:scale-95">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+                            </svg>
+                            Download CV (PDF)
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Content Container -->
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-14">
+
+            <!-- About / Summary -->
+            <section id="about" class="reveal scroll-mt-24">
+                <div class="flex items-center gap-3 mb-5">
+                    <div class="h-6 w-1.5 rounded-full bg-biotech-500"></div>
+                    <h2 class="text-2xl font-bold text-navy-900 dark:text-white tracking-tight">About &amp; Summary</h2>
+                </div>
+                <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 sm:p-8 border border-slate-200/80 dark:border-navy-800 shadow-sm">
+                    <p class="text-slate-700 dark:text-slate-300 leading-relaxed text-base sm:text-lg">
+                        M.S. Candidate in Nanoscale Science &amp; Engineering at the <strong class="font-semibold text-navy-900 dark:text-white">College of Nanotechnology, Science, and Engineering (CNSE), University at Albany</strong>, focused on nanoparticle-based cellular oxygen sensing, mammalian bioprocessing, and scalable pharmaceutical manufacturing.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Education -->
+            <section id="education" class="reveal scroll-mt-24">
+                <div class="flex items-center gap-3 mb-5">
+                    <div class="h-6 w-1.5 rounded-full bg-biotech-500"></div>
+                    <h2 class="text-2xl font-bold text-navy-900 dark:text-white tracking-tight">Education</h2>
+                </div>
+                <div class="space-y-4">
+                    <!-- M.S. -->
+                    <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-navy-800 shadow-sm hover:border-biotech-500/40 transition-colors">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <h3 class="text-lg font-bold text-navy-900 dark:text-white">M.S. in Nanoscale Science and Engineering</h3>
+                                <p class="text-biotech-700 dark:text-biotech-400 font-medium text-sm sm:text-base">
+                                    University at Albany (CNSE), Albany, NY
+                                </p>
+                            </div>
+                            <span class="inline-flex self-start sm:self-center px-3 py-1 rounded-full text-xs font-semibold bg-biotech-500/10 text-biotech-700 dark:text-biotech-300 border border-biotech-500/20">
+                                In Progress
+                            </span>
+                        </div>
+                        <div class="mt-4 pt-4 border-t border-slate-100 dark:border-navy-800">
+                            <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">Selected Coursework</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300">Kinetics (INSE 509, INSE 516)</span>
+                                <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300">Pharmaceuticals &amp; Biomanufacturing (INSE 521)</span>
+                                <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300">DNA Nanotechnology</span>
+                                <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300">Ecology &amp; Evolution</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- B.S. -->
+                    <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-navy-800 shadow-sm">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <h3 class="text-lg font-bold text-navy-900 dark:text-white">B.S. in Biology</h3>
+                                <p class="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
+                                    Completed prior to graduate studies
+                                </p>
+                            </div>
+                            <span class="inline-flex self-start sm:self-center px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-navy-800 text-slate-600 dark:text-slate-300">
+                                Completed
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Research Experience -->
+            <section id="research" class="reveal scroll-mt-24">
+                <div class="flex items-center gap-3 mb-5">
+                    <div class="h-6 w-1.5 rounded-full bg-biotech-500"></div>
+                    <h2 class="text-2xl font-bold text-navy-900 dark:text-white tracking-tight">Research Experience</h2>
+                </div>
+                <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 sm:p-8 border border-slate-200/80 dark:border-navy-800 shadow-sm relative overflow-hidden">
+                    <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2 mb-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-navy-900 dark:text-white">Graduate Research Assistant</h3>
+                            <p class="text-biotech-700 dark:text-biotech-400 font-medium">
+                                Prof. Susan Sharfstein Lab &mdash; University at Albany (CNSE)
+                            </p>
+                        </div>
+                        <span class="text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-navy-900/5 dark:bg-white/10 text-navy-800 dark:text-slate-200 self-start">
+                            Nanobio &amp; Biomanufacturing
+                        </span>
+                    </div>
+                    <ul class="space-y-3 text-slate-700 dark:text-slate-300 list-none">
+                        <li class="flex items-start gap-3">
+                            <span class="mt-2 w-1.5 h-1.5 rounded-full bg-biotech-500 flex-shrink-0"></span>
+                            <span>Conducting Master's thesis research on <strong class="font-semibold text-navy-900 dark:text-white">PtTFP nanoparticle-based oxygen sensing</strong> to quantify hypoxia in mammalian cells.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="mt-2 w-1.5 h-1.5 rounded-full bg-biotech-500 flex-shrink-0"></span>
+                            <span>Culturing suspension <strong class="font-semibold text-navy-900 dark:text-white">CHO-GS</strong> mammalian cells in T25 flasks using HyCell and Lonza PowerCHO media; performing TC10 viability assays and Hoechst nuclear staining protocols.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="mt-2 w-1.5 h-1.5 rounded-full bg-biotech-500 flex-shrink-0"></span>
+                            <span>Trained operator on <strong class="font-semibold text-navy-900 dark:text-white">Cytek Amnis ImageStreamX Mk II</strong> imaging flow cytometer, conventional flow cytometers, confocal microscopes, and plate readers.</span>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Selected Presentations & Academic Contributions -->
+            <section id="presentations" class="reveal scroll-mt-24">
+                <div class="flex items-center gap-3 mb-5">
+                    <div class="h-6 w-1.5 rounded-full bg-biotech-500"></div>
+                    <h2 class="text-2xl font-bold text-navy-900 dark:text-white tracking-tight">Selected Presentations &amp; Academic Contributions</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-navy-800 shadow-sm hover:-translate-y-0.5 transition-transform">
+                        <span class="text-xs font-bold uppercase tracking-wider text-biotech-600 dark:text-biotech-400">Manuscript (Submitted)</span>
+                        <h3 class="text-base font-bold text-navy-900 dark:text-white mt-2">Precision Chemistry (ACS)</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">
+                            Co-author on submitted manuscript in <em>Precision Chemistry</em> (American Chemical Society).
+                        </p>
+                    </div>
+                    <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-navy-800 shadow-sm hover:-translate-y-0.5 transition-transform">
+                        <span class="text-xs font-bold uppercase tracking-wider text-biotech-600 dark:text-biotech-400">Graduate Seminar &bull; INSE 521</span>
+                        <h3 class="text-base font-bold text-navy-900 dark:text-white mt-2">Pfizer Comirnaty mRNA/LNP Vaccine Biomanufacturing &amp; Formulation</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">
+                            Seminar presentation covering mRNA synthesis, lipid nanoparticle formulation, and scalable biomanufacturing.
+                        </p>
+                    </div>
+                    <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-navy-800 shadow-sm hover:-translate-y-0.5 transition-transform">
+                        <span class="text-xs font-bold uppercase tracking-wider text-biotech-600 dark:text-biotech-400">Lecture Presentation &bull; INSE 521</span>
+                        <h3 class="text-base font-bold text-navy-900 dark:text-white mt-2">Type 1 Diabetes Biomanufacturing</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">
+                            Covered recombinant human insulin production, stem-cell spheroids, and nanotech islet encapsulation.
+                        </p>
+                    </div>
+                    <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-navy-800 shadow-sm hover:-translate-y-0.5 transition-transform">
+                        <span class="text-xs font-bold uppercase tracking-wider text-biotech-600 dark:text-biotech-400">Graduate Journal Club</span>
+                        <h3 class="text-base font-bold text-navy-900 dark:text-white mt-2">DNA-Lipid Conjugates (DiPIDs) &amp; Hierarchical Nanoscale Self-Assembly</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">
+                            Critical review of amphiphilic DNA-lipid architectures and programmable nanoscale assembly.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Leadership & Commercialization Initiatives -->
+            <section id="projects" class="reveal scroll-mt-24">
+                <div class="flex items-center gap-3 mb-5">
+                    <div class="h-6 w-1.5 rounded-full bg-biotech-500"></div>
+                    <h2 class="text-2xl font-bold text-navy-900 dark:text-white tracking-tight">Leadership &amp; Commercialization Initiatives</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-navy-800 shadow-sm">
+                        <div class="w-10 h-10 rounded-xl bg-biotech-500/10 text-biotech-600 dark:text-biotech-400 flex items-center justify-center mb-4">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-navy-900 dark:text-white">Student Representative</h3>
+                        <p class="text-sm text-biotech-700 dark:text-biotech-400 font-medium mt-0.5">Nanobio Graduate Program, University at Albany</p>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-3 leading-relaxed">
+                            Advising prospective PhD applicants on research collaboration and NY CREATES nanotech complex access.
+                        </p>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-navy-900 to-navy-800 dark:from-navy-800 dark:to-navy-900 rounded-2xl p-6 text-white shadow-md border border-navy-700">
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="inline-flex px-3 py-1 rounded-full text-xs font-semibold bg-biotech-500/20 text-biotech-300 border border-biotech-400/30">
+                                RISE Participant
+                            </span>
+                        </div>
+                        <h3 class="text-lg font-bold">Research and Innovators Startup Exchange (RISE)</h3>
+                        <p class="text-slate-200 leading-relaxed text-sm mt-2">
+                            Evaluating capital-light commercial models (biosimilar commercialization, CMC advisory, non-GMP recombinant reagents) toward building biomanufacturing capacity in Southern Africa.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Technical Skills -->
+            <section id="skills" class="reveal scroll-mt-24">
+                <div class="flex items-center gap-3 mb-5">
+                    <div class="h-6 w-1.5 rounded-full bg-biotech-500"></div>
+                    <h2 class="text-2xl font-bold text-navy-900 dark:text-white tracking-tight">Technical Skills</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                    <!-- Category 1 -->
+                    <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-navy-800 shadow-sm">
+                        <h3 class="text-sm font-bold uppercase tracking-wider text-navy-900 dark:text-white mb-4 flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-biotech-500"></span>
+                            Cell Culture &amp; Bioprocessing
+                        </h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-navy-800 text-slate-800 dark:text-slate-200 border border-slate-200/60 dark:border-navy-700">CHO-GS Suspension Culture</span>
+                            <span class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-navy-800 text-slate-800 dark:text-slate-200 border border-slate-200/60 dark:border-navy-700">Aseptic Technique</span>
+                            <span class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-navy-800 text-slate-800 dark:text-slate-200 border border-slate-200/60 dark:border-navy-700">HyCell &amp; PowerCHO Media</span>
+                            <span class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-navy-800 text-slate-800 dark:text-slate-200 border border-slate-200/60 dark:border-navy-700">TC10 Automated Cell Counting</span>
+                            <span class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-navy-800 text-slate-800 dark:text-slate-200 border border-slate-200/60 dark:border-navy-700">Hoechst Staining</span>
+                        </div>
+                    </div>
+
+                    <!-- Category 2 -->
+                    <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-navy-800 shadow-sm">
+                        <h3 class="text-sm font-bold uppercase tracking-wider text-navy-900 dark:text-white mb-4 flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-biotech-500"></span>
+                            Analytical &amp; Imaging Instrumentation
+                        </h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1.5 rounded-lg text-xs font-medium bg-biotech-50 dark:bg-biotech-500/10 text-biotech-800 dark:text-biotech-300 border border-biotech-200/60 dark:border-biotech-500/20">Cytek Amnis ImageStreamX Mk II</span>
+                            <span class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-navy-800 text-slate-800 dark:text-slate-200 border border-slate-200/60 dark:border-navy-700">Conventional Flow Cytometry</span>
+                            <span class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-navy-800 text-slate-800 dark:text-slate-200 border border-slate-200/60 dark:border-navy-700">Confocal Microscopy</span>
+                            <span class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-navy-800 text-slate-800 dark:text-slate-200 border border-slate-200/60 dark:border-navy-700">Plate Readers</span>
+                        </div>
+                    </div>
+
+                    <!-- Category 3 -->
+                    <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-navy-800 shadow-sm">
+                        <h3 class="text-sm font-bold uppercase tracking-wider text-navy-900 dark:text-white mb-4 flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-biotech-500"></span>
+                            Core Coursework &amp; Focus Areas
+                        </h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-navy-800 text-slate-800 dark:text-slate-200 border border-slate-200/60 dark:border-navy-700">Biomanufacturing</span>
+                            <span class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-navy-800 text-slate-800 dark:text-slate-200 border border-slate-200/60 dark:border-navy-700">Nanoscale Thermodynamics &amp; Kinetics</span>
+                            <span class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-navy-800 text-slate-800 dark:text-slate-200 border border-slate-200/60 dark:border-navy-700">DNA Nanotechnology</span>
+                            <span class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-navy-800 text-slate-800 dark:text-slate-200 border border-slate-200/60 dark:border-navy-700">Nanoparticle Oxygen Sensing (PtTFP)</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-200 dark:border-navy-800 bg-white dark:bg-navy-900 mt-12">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500 dark:text-slate-400">
+            <div class="flex items-center gap-2 font-medium text-navy-900 dark:text-white">
+                <span>Sean Nyatsine</span>
+                <span class="text-slate-300 dark:text-navy-700">&bull;</span>
+                <span class="text-slate-500 dark:text-slate-400 font-normal">Albany, NY</span>
+                <span class="text-slate-300 dark:text-navy-700 no-print">&bull;</span>
+                <a href="https://www.linkedin.com/in/sean-nyatsine/" target="_blank" rel="noopener noreferrer" class="no-print text-biotech-600 dark:text-biotech-400 hover:underline font-normal">LinkedIn</a>
+            </div>
+            <p class="text-xs sm:text-sm">&copy; 2026 Sean Nyatsine. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        // Dark Mode Toggle Logic
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const darkIcon = document.getElementById('theme-toggle-dark-icon');
+        const lightIcon = document.getElementById('theme-toggle-light-icon');
+
+        // Initialize theme based on localStorage or system preference
+        if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+            lightIcon.classList.remove('hidden');
+            darkIcon.classList.add('hidden');
+        } else {
+            document.documentElement.classList.remove('dark');
+            darkIcon.classList.remove('hidden');
+            lightIcon.classList.add('hidden');
+        }
+
+        themeToggleBtn.addEventListener('click', function () {
+            darkIcon.classList.toggle('hidden');
+            lightIcon.classList.toggle('hidden');
+
+            if (document.documentElement.classList.contains('dark')) {
+                document.documentElement.classList.remove('dark');
+                localStorage.setItem('color-theme', 'light');
+            } else {
+                document.documentElement.classList.add('dark');
+                localStorage.setItem('color-theme', 'dark');
+            }
+        });
+
+        // Subtle Fade-In Scroll Reveal Observer
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -40px 0px'
+        });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+    </script>
+</body>
+</html>
